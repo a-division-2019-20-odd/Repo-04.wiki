@@ -40,14 +40,14 @@ the chocolate wrapping process undergoes different wrapping stages depending on 
 ### 1.Single Stage Primary Wrapping
 it involves wrapping the chocolate in one or two packaging materials in one operation. generally fold wrapping is done in this process
 
-2. Secondary Wrapping
+### 2. Secondary Wrapping
 this is immediately followed after the primary wrapping, this process involves 
-cellophane wrapping
-paper wrap or a cardboard label
+**cellophane wrapping**
+**paper wrap or a cardboard label**
 the main machines used in this process are fold wrapping machines.
 
-3. Tertiary Wrapping 
+### 3. Tertiary Wrapping 
 this wrapping process involves placing the wrapped chocolates in open or closed cartons. You can then seal the carton with cellophane for extra security of the chocolate 
 
-4. Final Wrapping
-this is the final stage of packaging before releasing the chocolate for dispatch to different locations. it involves the use of downstream equipment in the production chain such as shipping pallets or cartons 
+### 4. Final Wrapping
+this is the final stage of packaging before releasing the chocolate for dispatch to different locations. it involves the use of downstream equipment in the production chain such as shipping pallets or cartons. 
