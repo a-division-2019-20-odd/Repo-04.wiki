@@ -51,3 +51,35 @@ this wrapping process involves placing the wrapped chocolates in open or closed 
 
 ### 4. Final Wrapping
 this is the final stage of packaging before releasing the chocolate for dispatch to different locations. it involves the use of downstream equipment in the production chain such as shipping pallets or cartons. 
+
+# Types Of Chocolate Wrapping Machine 
+
+##  1 Chocolate coin wrapping machine
+
+this device is used to wrap chocolates in the form of a coin. one has many options here the product can be with single chromo paper for colored paper.
+
+![](https://sc01.alicdn.com/kf/HTB1e0OoJXuWBuNjSszbq6AS7FXal/Wrapping-Machine-Chocolate-Coins.jpg_350x350.jpg)
+
+### Advantages of this machine 
+it has a servo intelligence control system that operates the machine with a lot of ease. it produces very less noise which makes the working environment comfortable for the operators. the machine is fully automatic for the process of filling, feeding, sealing of chocolates. the machine has sensors that will automatically stop the production process in case something goes wrong.
+
+### Disadvantages of this machine
+the initial cost of purchasing this machine is extremely high and it requires a lot of space for its assembly which is not practical for small chocolate manufacturing units.
+
+### Key features of this machine
+it has a big production capacity, it requires a high power requirement, it has a touch scree and plc control system to understand the commands. it is equipped with sensors to detect the presence of chocolate and paper. it also has flexible die mould sysytem which can change to different sizes and shapes.
+
+### Main parts 
+the machine has a chocolate foil cutting unit also it has a chocolate wrapping units that simultaneously wraps the chocolate from the top and bottom. distribution system consisting of a conveyor belt and the feeders. the machine has an intelligent temperature controller which makes sure the chocolate does not melt when the production has been running for long due to heat dissipation by the machine and plc control system for smooth autonomous production.
+
+### Finished product
+![](https://u5j4h3u7.stackpathcdn.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/1/7/17376_kingsway_milk_choc_coins_pieces.jpg)
+
+### ##2. Chocolate fold wrapping machine
+this machine automatically wraps chocolates in the form of tablets and parlances of different sizes in the envelope style. it can wrap chocolates with one or two films at the same time. it uses single or backed aluminium to wrap the chocolate with a special outlet group that guarantees a perfect seal.
+
+### Advantages of this machine 
+it produces a good output in a small time. it is flexible and can easily wrap chocolate of any size using different materials. it also has a color mark tracing system which improves the efficiency . it is fully auto mated and saves time and has full precision.
+
+### Disadvantages of this machine
+it is extremely expensive to purchase and install in the production line . it is very big in size and occupies a lot of space and creates a lot of noise during production.
