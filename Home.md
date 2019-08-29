@@ -76,6 +76,7 @@ the machine has a chocolate foil cutting unit also it has a chocolate wrapping u
 ![](https://u5j4h3u7.stackpathcdn.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/1/7/17376_kingsway_milk_choc_coins_pieces.jpg)
 
 ### ##2. Chocolate fold wrapping machine
+![](https://www.saintyco.com/wp-content/uploads/2017/10/DZB220-Chocolate-Fold-Wrapping-Machine-1.jpg)
 this machine automatically wraps chocolates in the form of tablets and parlances of different sizes in the envelope style. it can wrap chocolates with one or two films at the same time. it uses single or backed aluminium to wrap the chocolate with a special outlet group that guarantees a perfect seal.
 
 ### Advantages of this machine 
