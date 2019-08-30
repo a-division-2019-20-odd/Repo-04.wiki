@@ -84,3 +84,11 @@ it produces a good output in a small time. it is flexible and can easily wrap ch
 
 ### Disadvantages of this machine
 it is extremely expensive to purchase and install in the production line . it is very big in size and occupies a lot of space and creates a lot of noise during production.
+
+### Key features of this machine
+this machine has different holders with gears that can control the speed of the folders. it is equipped with a special adhesive group to reinforce the scale, besides this the machine is completely automated which increases the efficiency of wrapping, it also has a malfunction alarm which will stop the production process in case anything goes wrong.
+since this is the most commonly used wrapping machine it also equipped with a lot of segment leading features like:
+A compressed air pumping system which avoids the formation of air bubbles during folding, an adjustable mould enabling system for wrapping of chocolates of different sizes. the machine has an advanced distribution system with a feeder tube, conveyor belt, motors and gears to control speed. it is equipped with sensors which scans if the chocolates have been wrapped properly, roll holders, pueumatic sysytems that assist in the pumping of chocolate through the delivery system, an electrical system which controls the whole production process.
+
+## 3. Chocolate foil wrapping machine 
+![](https://www.saintyco.com/wp-content/uploads/2017/10/CFW200-Chocolate-Foil-Wrapping-Machine-1.jpg)
