@@ -160,3 +160,87 @@ The machine materials such as stainless steel ensure easy flow and no contaminat
 .a wrapping system that will accurately wrap and cut the wrapping material around the chocolates bars.
 
 ![](https://www.newtonscreen.com/images/products/khggg-bsnmc.jpg)
+
+
+# Working Principle of The Machine
+
+In order to increase production of chocolate bars and save money, a machine should be designed and manufactured to wrap t chocolate bars etc products. The machine should be able to wrap both the inner foil and the outer paper sleeve in a manner that makes repeatable and neat folds, while being quicker than wrapping by hand. To make this machine as easy as possible to use and reduce costs automation is required. This will eliminate tedious human movements of folding with a simple human movement to drive a mechanism that will precisely fold the wrapper around the chocolate bar.
+
+## Expanded design brief:
+
+###  Step 1. Preparing the main ingredients.
+In this case, the main ingredients are the chocolate and the wrappers.
+In a complete production line, you will find different types of machines performing different functions.
+In this case, the chocolate wrapping machine receives complete chocolate from the production line.
+At the same time, you will load the chocolate wrappers onto the wrappers hopper.
+Ensure that the machine is in proper working condition before switching it on.
+
+### Step Two: Wrapping the Chocolates
+There are different types of wrappers that you can use in the wrapping process.
+The wrapping process also varies and follows different wrapping stages.
+In this case, we are going to look at the single stage primary wrapping of chocolates.
+As soon as the chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.
+The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
+
+### Step Three: Cutting the Chocolates Wrappers
+After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size.
+After that it moves the wrapped chocolates on to the sealing stage.
+
+### Step Four: Sealing the Chocolate Wrappers
+At this point, the machine will automatically seal the loose ends of the chocolate wrappers.
+The sealing may be in form of laser heating, or the use of glue.
+
+### Step Five: Printing the Chocolate Wrappers
+The wrapping process comes to an end with the decoration of the wrappers.
+The printers make different impressions and designs on the wrappers.
+It also includes the manufacturing and expiry dates on the wrappers.
+
+### Step Six: Packaging the Chocolate
+As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.
+The wrappers should have complete seals that are easy to open.
+You should also confirm the prints on the wrappers making sure they meet your requirements.
+After that, the machine can automatically package them into different cartons.
+Other Support Machine in Chocolate Production Line
+To optimize the production of chocolates, you will need to have other types of support machines in the production line.
+### Some of the support machines that you will need include:
+### i.  Tempering Machine
+You can use the machine in heating, cooling, and mixing the chocolate to enable it to achieve a smooth and crispy crystallization.
+The machine heats the chocolate more than once to achieve a certain temperature.
+### ii. Automatic Chocolate Depositor
+This machine automatically deposits chocolate into various cavity molds.
+The level of accuracy and uniformity eliminate the need of using your hands to fill the cavity molds.
+### iii. Chocolate Enrobers 
+You can use this machine to make a thin medium of chocolate coating on different products such as nuts and cookies.
+### iv. Automatic Demoulder
+The automatic demoulding machine removes or demoulds bars or pralines from the chocolate moulds.
+### v. Automatic Moulding Machine
+The machine automatically moulds and shapes the chocolate into various forms according to your requirements.
+After setting the parameters, you can use it to make various chocolate assorted products.
+### vi. Biscuit Feeding Unit
+In case you are including biscuits in your chocolate, you will need a biscuit feeding equipment.
+The equipment automatically controls and feeds the biscuits into the different moulds.
+### vii. Granule Dosing Equipment
+The machine combines the use of lapel spreader and the pneumatic system to dose different granules into moulds.
+### viii. Chocolate Granule Mixer
+It mixes granules and pure chocolates volumetrically and homogenously.
+After that, it channels and allows the mixture to flow to the automatic chocolate depositor.
+### ix. Feeder Mixer
+Varies and regulates the different inclusions such as raisins, groundnuts, fruit pieces, and rice crisps.
+It ensures that the number of inclusions is in proportion to the amount of chocolate.
+### x. Nut Feeder
+In case you decide to use nuts in the production of chocolate, you will need to use a nut feeder.
+The machine feeds nuts into the moulds during the production process.
+### xi. Chocolate Analysis Equipment
+You can use this machine in the quality assessment of the chocolate before proceeding to fill and weighing.
+It will signal you in case the chocolate does not meet the right quality requirements.
+### xii. Filling and Weighing Equipment
+The equipment assists in the faster, easier and more accurate mode of filling and weighing chocolate.
+All you have to do is set the parameters and allow the machine to proceed.
+### xiii. Chocolate Pumps
+The pumps assist in pushing the chocolate through the pipes in the production line.
+This is regardless of the physical properties of the chocolate.
+
+
+
+
+
