@@ -252,8 +252,9 @@ As explained above one machine composes various mechatronic systems which co ord
 # Cost of Manufacturing
 The cost of manufacturing a chocolate wrapping machine is extremely high on an average, manufacturing a good machine which is fully automated costs about Rs.6 lacks. which makes it extremely difficult to use, it could be made cheaper if these machines are manufactured in the country, rather than being imported from outside.
 
-THANK YOU!!!!!!!!!
-Niervan Mathreja.
-Veerseh Angadi. 
-Sahana.
-Sayeed.
+THANKING YOU!!!!!!!!!
+
+_**Niervan Mathreja.**_
+**_Veerseh Angadi. _**
+**_Sahana._**
+_**Sayeed.**_
