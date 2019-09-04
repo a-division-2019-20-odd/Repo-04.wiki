@@ -240,7 +240,11 @@ All you have to do is set the parameters and allow the machine to proceed.
 The pumps assist in pushing the chocolate through the pipes in the production line.
 This is regardless of the physical properties of the chocolate.
 
+# Mechanism of The Machine
+if we think of the machine as a complex mechatronic system then one can use look at the following diagram and understand the working principle of the machines.
+![](https://mechatronics.colostate.edu/figures/2-0.jpg)
 
-
-
-
+The machine as we have studied earlier is equipped with multiple sensors which detects the chocolate entering the wrapping machine. A machine is equipped with multiple sensors which will enable to identify which type of wrapping it has to perform depending on the shape and size of the chocolate. Then the sensor sends input signal to the main controllers and processors which enable the wrapper rollers to their job by holding the chocolate and it also decides if the chocolate has to fold wrapped, twist wrapped etc.. 
+then once this is done other sensors scan the chocolate to check if the packing has been done properly and let the chocolates which pass the test for their heating treatment and let them enter the final stage of wrapping where each chocolate is marked with a serial number and is packed into cartons for dispatch into the market.
+These machines function with multiple sensors, input digital signal readers, micro controllers, output digital signals and a lot of actuators which enable this complicated process.
+As explained above one machine composes various mechatronic systems which co ordinate with each other using different programs and software which make manufacturing extremely easy and quick which enables the manufacturers to meet the market demands with ease.
