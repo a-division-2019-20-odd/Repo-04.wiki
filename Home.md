@@ -248,3 +248,12 @@ The machine as we have studied earlier is equipped with multiple sensors which d
 then once this is done other sensors scan the chocolate to check if the packing has been done properly and let the chocolates which pass the test for their heating treatment and let them enter the final stage of wrapping where each chocolate is marked with a serial number and is packed into cartons for dispatch into the market.
 These machines function with multiple sensors, input digital signal readers, micro controllers, output digital signals and a lot of actuators which enable this complicated process.
 As explained above one machine composes various mechatronic systems which co ordinate with each other using different programs and software which make manufacturing extremely easy and quick which enables the manufacturers to meet the market demands with ease.
+
+# Cost of Manufacturing
+The cost of manufacturing a chocolate wrapping machine is extremely high on an average, manufacturing a good machine which is fully automated costs about Rs.6 lacks. which makes it extremely difficult to use, it could be made cheaper if these machines are manufactured in the country, rather than being imported from outside.
+
+THANK YOU!!!!!!!!!
+Niervan Mathreja.
+Veerseh Angadi. 
+Sahana.
+Sayeed.
