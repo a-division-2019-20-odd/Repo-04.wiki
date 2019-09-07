@@ -32,7 +32,10 @@
 
 After the basic literary survey with the customer the respective observations and requirements were obtained 
 
-|Observations|Requirements|
-|------------|------------|
+|S.no||Observations|Requirements|      
+|----||------------|------------|    
+    
+
+
 
 
