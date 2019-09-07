@@ -1,1 +1,5 @@
-hi
+NEED STATEMENT: CHOCOLATE WRAPPING MACHINE
+DESIGNERS: Niervan, Veeresh.A , Saiyad , Sahana
+CLIENT: Mr.Ashwin 
+USERS: BVB Chocolates.
+
