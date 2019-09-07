@@ -13,7 +13,7 @@
 |5|Should the machine be automated?|YES|YES|-----|-----|
 |6|Should the machine be safe?| The machine should be extremely safe to operate|YES|-----|-----|
 |7|Should the machine be user friendly?|YES|YES|-----|-----|
-|8|Should the machine be recyclable?|YES|YES|-----|-----|
+|8|Should the machine be recyclable and eco friendly?|YES|YES|-----|-----|
 |9|What should be the life of the machine?|Minimum of 5 years|-----|YES|-----|
 |10|Do you want a malfunction safety system?|YES|-----|-----|YES|
 |11|What type of packing do you want the machine to perform?|Twist wrapping and Fold wrapping|-----|-----|YES|
@@ -31,10 +31,45 @@
 ### Analysis with observation table 
 
 After the basic literary survey with the customer the respective observations and requirements were obtained 
+     
+|S.no|Observations|Requirements|    
+|----|------------|------------|
+|1|The machine should be rugged and reasonably priced|Good body frame work within the budget of Rs.4000|
+|2|The machine should not affect the environment and should be recyclable|The machine should be equipped with non toxic materials and biodegradable plastic|
+|3|The machine should be automated, safe and user friendly|The machine should have sensors to detect any manufacturing problems, it should have a malfunction alarm and a screen to change the controls|
+|4| The machine should be portable| The machine can function on regular power supply when its been shifted|
 
-|S.no||Observations|Requirements|      
-|----||------------|------------|    
-    
+## THE OBJECTIVES:
+1. Automation
+2. Safety
+3. User Friendly
+4. Eco Friendly 
+5. Portable
+6. Stylish
+
+_**## PAIR-WISE COMPARISON CHART(PCC):**_        
+
+|OBJECTIVE|AUTOMATION|USER FRIENDLY|ECO FRIENDLY|PORTABLE|STYLISH|SAFETY|TOTAL|
+|---------|----------|-------------|------------|--------|-------|------|-----|
+|AUTOMATION|-----|1|1|1|1|0|4|
+|USER FRIENDLY|0|-----|0|1|1|0|2|
+|ECO FRIENDLY|0|1|-----|1|1|0|3|
+|PORTABLE|0|0|0|-----|1|0|1|
+|STYLISH|0|0|0|0|-----|0|0|
+|SAFETY|1|1|1|1|1|-----|5|
+
+_**## The Objectives in Decreasing Order of Importance**_      
+    _ 1. Safety   _    
+    _2. Automation_        
+    _3. Eco Friendly_            
+    _4. User Friendly_        
+    _5. Portable_       
+    _6. stylish_        
+
+# **PROBLEM DEFINITION VERSION 1.1**
+
+Design a chocolate wrapping machine which is safe to use for a small enterprise. The machine should be automated, eco friendly,and user friendly. The machine can be portable and should look decent with a rugged look.
+
 
 
 
