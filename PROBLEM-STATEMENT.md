@@ -6,7 +6,7 @@
 
 
 
-|S.no|Questions such as|Answer of the client|Objective|Constraints|Functions|
+|S.no|Questions|Answer of the client|Objective|Constraints|Functions|
 |----|-----------------|--------------------|---------|-----------|---------|
 |1|Which enterprise is the machine being used for?|Small|YES|-----|-----|
 |2|What is the budget of the project?|Rs.10,000|-----|YES|-----|
