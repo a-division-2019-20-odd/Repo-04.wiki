@@ -33,7 +33,7 @@
 |23|Do you want a packaging alert system?|YES|-----|-----|YES| 
 |24|How do you want the machine to take inputs?|A touch screen|-----|-----|YES|     
 
-### Analysis with observation table 
+### Analysis with observation table:
 
 After the basic literary survey with the customer the respective observations and requirements were obtained 
      
@@ -63,7 +63,7 @@ After the basic literary survey with the customer the respective observations an
 |STYLISH|0|0|0|0|-----|0|0|
 |SAFETY|1|1|1|1|1|-----|5|
 
-## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE      
+## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE:     
 1. Safety
 2. Automation  
 3. Eco-friendly  
@@ -71,7 +71,7 @@ After the basic literary survey with the customer the respective observations an
 5. Portable    
 6. Stylish  
 
-# PROBLEM DEFINITION VERSION 1.1
+# PROBLEM DEFINITION VERSION 1.1:
 
 Design a chocolate wrapping machine which is safe to use for a small enterprise. The machine should be automated, eco friendly,and user friendly. The machine can be portable and should look decent with a rugged look.
 
@@ -84,12 +84,12 @@ Design a chocolate wrapping machine which is safe to use for a small enterprise.
 6. The thickness of the wrapping should be 0.5mm
 7. The heaviest pallet has to be of 75gm.
 8. Life of 5 years or greater
-# PROBLEM DEFINITION VERSION 1.2
+# PROBLEM DEFINITION VERSION 1.2:
  
 Design a chocolate wrapping machine which is safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of Rs.10,000 and it has to be delivered within 3 months. The machine should be automated, userfriendly and it should have a production rate of 100 units. The size of the machine should not exceed 2ftx3ftx1ft, the packaging thickness has to 0.5mm, the heaviest pallet has to be of 75gm and this machine should run a minimum of 8 hours on battery. The machine can be portable and it has to be rugged with an aesthetic look.
 
 
-## THE FUNCTIONS ARE
+## THE FUNCTIONS ARE:
 1. Malfunction alarm.
 2. Twist wrapping has to be performed by the machine.
 3. Code reader and marker. 
@@ -100,7 +100,7 @@ Design a chocolate wrapping machine which is safe,with a minimum life of 5 years
 8. Touch screen to control functions.
 9. Back up batteries for the machine to function for 8 hours when solar panels are under maintenance.
 
-# PROBLEM DEFINITION VERSION 1.3
+# PROBLEM DEFINITION VERSION 1.3:
 
 Design a chocolate wrapping which is safe,with a minimum life of 5 years for a small enterprise. The machine should be made with a budget Rs.10,000 and has to delivered with in 3 months. The machine should be automated, user friendly, and eco-friendly. It has to equipped with a touchscreen to read inputs , an alerting system in the form of an alarm to notify when the production is over and the packaging material is about to get over. The machine should have a code reader, code marker and a price printer, the machine should be equipped with a malfunction alarm to check if any maintenance is due.The heaviest pallet should be of 75gm. The machine should have back up batteries which function for 8 hours as it is solar powered. The size of the machine should not exceed 2ftx3ftx1ft,it should have a production rate of 100 units of per hour. The twist wrapping material thickness which is biodegradable plastic and aluminum should be 0.5mm . The machine can be portable and it has be rugged with an aesthetic look.
 
