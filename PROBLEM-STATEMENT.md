@@ -39,7 +39,7 @@ After the basic literary survey with the customer the respective observations an
      
 |S.no|Observations|Requirements|    
 |----|------------|------------|
-|1|The machine should be rugged and reasonably priced|Good body frame work within the budget of Rs.4000|
+|1|The machine should be rugged and reasonably priced|Good body frame work within the budget of Rs.10,000|
 |2|The machine should not affect the environment and should be recyclable|The machine should be equipped with non toxic materials and biodegradable plastic|
 |3|The machine should be automated, safe and user friendly|The machine should have sensors to detect any manufacturing problems, it should have a malfunction alarm and a touch screen to change the controls|
 |4| The machine should be portable| The machine can function on regular power supply or back up batteries when its been shifted|
