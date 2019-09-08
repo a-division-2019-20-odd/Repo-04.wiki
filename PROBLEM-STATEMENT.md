@@ -7,9 +7,9 @@
 |S.no|Questions such as|Answer of the client|Objective|Constraints|Functions|
 |----|-----------------|--------------------|---------|-----------|---------|
 |1|Which enterprise is the machine being used for?|Small|YES|-----|-----|
-|2|What is the budget of the project?|Rs.4000|-----|YES|-----|
+|2|What is the budget of the project?|Rs.10,000|-----|YES|-----|
 |3|What should be the size of the machine?|2ft X3ft X1ft|-----|YES|-----|
-|4|What is the expected rate of production?|20 pieces per hour|-----|YES|-----|
+|4|What is the expected rate of production?|100 units per hour|-----|YES|-----|
 |5|Should the machine be automated?|YES|YES|-----|-----|
 |6|Should the machine be safe?| The machine should be extremely safe to operate|YES|-----|-----|
 |7|Should the machine be user friendly?|YES|YES|-----|-----|
@@ -27,6 +27,9 @@
 |19| Should the machine be portable?| YES|YES|-----|-----|
 |20|What should be thickness of your wrapping?|0.5mm|-----|YES|-----|         
 |21| What is the weight of the heaviest pallet and the weight of the biggest chocolate?|The weight of the biggest pallet is 75gms and the weight of the biggest chocolate is 50gm|-----|YES|-----|
+|22|Do you want a price printer in the machine?|YES|-----|-----|YES|    
+|23|Do you want a packaging alert system?|YES|-----|-----|YES| 
+|24|How do you want the machine to take inputs?|A touch screen|-----|-----|YES|     
 
 ### Analysis with observation table 
 
@@ -36,8 +39,8 @@ After the basic literary survey with the customer the respective observations an
 |----|------------|------------|
 |1|The machine should be rugged and reasonably priced|Good body frame work within the budget of Rs.4000|
 |2|The machine should not affect the environment and should be recyclable|The machine should be equipped with non toxic materials and biodegradable plastic|
-|3|The machine should be automated, safe and user friendly|The machine should have sensors to detect any manufacturing problems, it should have a malfunction alarm and a screen to change the controls|
-|4| The machine should be portable| The machine can function on regular power supply when its been shifted|
+|3|The machine should be automated, safe and user friendly|The machine should have sensors to detect any manufacturing problems, it should have a malfunction alarm and a touch screen to change the controls|
+|4| The machine should be portable| The machine can function on regular power supply or back up batteries when its been shifted|
 
 ## THE OBJECTIVES:
 1. Automation
@@ -47,7 +50,7 @@ After the basic literary survey with the customer the respective observations an
 5. Portable
 6. Stylish
 
-_**## PAIR-WISE COMPARISON CHART(PCC):**_        
+## PAIR-WISE COMPARISON CHART:(PCC)       
 
 |OBJECTIVE|AUTOMATION|USER FRIENDLY|ECO FRIENDLY|PORTABLE|STYLISH|SAFETY|TOTAL|
 |---------|----------|-------------|------------|--------|-------|------|-----|
@@ -58,7 +61,7 @@ _**## PAIR-WISE COMPARISON CHART(PCC):**_
 |STYLISH|0|0|0|0|-----|0|0|
 |SAFETY|1|1|1|1|1|-----|5|
 
-_**## The Objectives in Decreasing Order of Importance**_      
+## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE      
     _ 1. Safety   _    
     _2. Automation_        
     _3. Eco Friendly_            
@@ -66,10 +69,36 @@ _**## The Objectives in Decreasing Order of Importance**_
     _5. Portable_       
     _6. stylish_        
 
-# **PROBLEM DEFINITION VERSION 1.1**
+# PROBLEM DEFINITION VERSION 1.1
 
 Design a chocolate wrapping machine which is safe to use for a small enterprise. The machine should be automated, eco friendly,and user friendly. The machine can be portable and should look decent with a rugged look.
 
+## THE CONSTRAINTS ARE:
+1. The budget of the project is Rs.10,000.    
+2. The size of the machine should not exceed 2ftx3ftx1ft.
+3. The production rate of the machine should be 100 units per hour.
+4. The machine should be delivered with in a time span of 3 months.
+5. The machine has to run of 8 hours on battery if the solar panels are under maintenance etc..
+6. The thickness of the wrapping should be 0.5mm
+7. The heaviest pallet has to be of 75gm.
+
+# PROBLEM DEFINITION VERSION 1.2
+ 
+Design a chocolate wrapping machine which is safe to use for a small enterprise. The machine has to be made with a budget of Rs.10,000 and it has to be delivered within 3 months. The machine should be automated, userfriendly and it should have a production rate of 100 units. The size of the machine should not exceed 2ftx3ftx1ft, the packaging thickness has to 0.5mm, the heaviest pallet has to be of 75gm and this machine should run a minimum of 8 hours on battery. The machine can be portable and it has to be rugged with an aesthetic look.
+
+
+## THE FUNCTIONS ARE
+1. Malfunction alarm.
+2. Twist wrapping has to be performed by the machine.
+3. Code reader and marker. 
+4. Price printer.
+5. Solar powered.
+6. Alerting system when the production process is complete.
+7. Alerting system to notify people is the packaging materials are about to run out.
+8. Touch screen to control functions.
+9. Back up batteries for the machine to function for 8 hours when solar panels are under maintenance.
+
+# PROBLEM DEFINITION VERSION 1.3
 
 
 
