@@ -18,7 +18,7 @@
 |8|Should the machine be recyclable and eco friendly?|YES|YES|-----|-----|
 |9|What should be the life of the machine?|Minimum of 5 years|-----|YES|-----|
 |10|Do you want a malfunction safety system?|YES|-----|-----|YES|
-|11|What type of packing do you want the machine to perform?|Twist wrapping and Fold wrapping|-----|-----|YES|
+|11|What type of packing do you want the machine to perform?|Twist wrapping|-----|-----|YES|
 |12|Should the machine have a code reader and marker?|YES|-----|-----|YES|
 |13|How do want the machine to draw power?| The machine should run on solar energy|-----|-----|YES|
 |14|What type of wrapping materials will be used?|Biodegradable plastic and Aluminum foil|-----|-----|YES|
