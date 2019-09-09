@@ -60,7 +60,7 @@ After the basic literary survey with the customer the respective observations an
 |USER FRIENDLY|0|-----|0|1|1|0|2|
 |ECO FRIENDLY|0|1|-----|1|1|0|3|
 |PORTABLE|0|0|0|-----|1|0|1|
-|STYLISH|0|0|0|0|-----|0|0|
+|RUGGED|0|0|0|0|-----|0|0|
 |SAFETY|1|1|1|1|1|-----|5|
 
 ## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE:     
