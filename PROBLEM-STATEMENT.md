@@ -19,7 +19,7 @@
 |9|What should be the life of the machine?|Minimum of 5 years|-----|YES|-----|
 |10|Do you want a malfunction safety system?|YES|-----|-----|YES|
 |11|What type of packing do you want the machine to perform?|Twist wrapping|-----|-----|YES|
-|12|Should the machine have a code reader and marker?|YES|-----|-----|YES|
+|12|Should the machine have a code reader, marker and unit counter?|YES|-----|-----|YES|
 |13|How do want the machine to draw power?| The machine should run on solar energy|-----|-----|YES|
 |14|What type of wrapping materials will be used?|Biodegradable plastic and Aluminum foil|-----|-----|YES|
 |15|When do you expect the machine to be delivered?| Within 3 months once the order is confirmed|-----|YES|-----|
@@ -99,10 +99,10 @@ Design a chocolate twist wrapping machine which is safe,with a minimum life of 5
 7. Alerting system to notify people is the packaging materials are about to run out.
 8. Touch screen to control functions.
 9. Back up batteries for the machine to function for 8 hours when solar panels are under maintenance.
-
+10. Unit counter.
 # PROBLEM DEFINITION VERSION 1.3:
 
-Design a twist chocolate wrapping which is safe,with a minimum life of 5 years for a small enterprise. The machine should be made with a budget Rs.10,000 and has to delivered with in 3 months. The machine should be automated, user friendly, and eco-friendly. It has to equipped with a touchscreen to read inputs , an alerting system in the form of an alarm to notify when the production is over and the packaging material is about to get over. The machine should have a code reader, code marker and a price printer, the machine should be equipped with a malfunction alarm to check if any maintenance is due.The heaviest pallet should be of 75gm. The machine should have back up batteries which function for 8 hours as it is solar powered. The size of the machine should not exceed 2ftx3ftx1ft,it should have a production rate of 200 units  per hour. The twist wrapping material thickness which is biodegradable plastic and aluminum should be 0.5mm . The machine can be portable and it has be rugged with an aesthetic look.
+Design a twist chocolate wrapping which is safe,with a minimum life of 5 years for a small enterprise. The machine should be made with a budget Rs.10,000 and has to delivered with in 3 months. The machine should be automated, user friendly, and eco-friendly. It has to equipped with a touchscreen to read inputs , an alerting system in the form of an alarm to notify when the production is over and the packaging material is about to get over. The machine should have a code reader, code marker, a unit counter and a price printer, the machine should be equipped with a malfunction alarm to check if any maintenance is due.The heaviest pallet should be of 75gm. The machine should have back up batteries which function for 8 hours as it is solar powered. The size of the machine should not exceed 2ftx3ftx1ft,it should have a production rate of 200 units  per hour. The twist wrapping material thickness which is biodegradable plastic and aluminum should be 0.5mm . The machine can be portable and it has be rugged with an aesthetic look.
 
 After the analysis, _problem definition version 1.3_ is the final problem statement statement for Mr.Ashwin (BVB CHOCOLATES).    
 
