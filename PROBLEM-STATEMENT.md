@@ -56,7 +56,7 @@ After the basic literary survey with the customer the respective observations an
 
 |OBJECTIVE|AUTOMATIC|USER FRIENDLY|ECO FRIENDLY|PORTABLE|RUGGED|SAFETY|TOTAL|
 |---------|----------|-------------|------------|--------|-------|------|-----|
-|AUTOMATION|-----|1|1|1|1|0|4|
+|AUTOMATIC|-----|1|1|1|1|0|4|
 |USER FRIENDLY|0|-----|0|1|1|0|2|
 |ECO FRIENDLY|0|1|-----|1|1|0|3|
 |PORTABLE|0|0|0|-----|0|0|0|
