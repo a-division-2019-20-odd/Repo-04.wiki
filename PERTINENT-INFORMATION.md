@@ -1,6 +1,8 @@
 Welcome to the Repo-04
-# Gathering Pertinent Information.
-# Our Chocolate Wrapping Machine. 
+
+ # Chocolate Wrapping Machine. 
+
+
 ## Aim:
   our groups aim is to manufacture a chocolate wrapping machine which saves time to wrap the chocolate manually and also use environmental friendly packaging options other than plastic. 
 
