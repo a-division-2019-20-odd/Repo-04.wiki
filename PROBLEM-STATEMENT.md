@@ -45,16 +45,16 @@ After the basic literary survey with the customer the respective observations an
 |4| The machine should be portable| The machine can function on regular power supply or back up batteries when its been shifted|
 
 ## THE OBJECTIVES:
-1. Automation
+1. Automatic
 2. Safety
 3. User Friendly
 4. Eco Friendly 
 5. Portable
-6. Stylish
+6. Rugged
 
 ## PAIR-WISE COMPARISON CHART:(PCC)       
 
-|OBJECTIVE|AUTOMATION|USER FRIENDLY|ECO FRIENDLY|PORTABLE|STYLISH|SAFETY|TOTAL|
+|OBJECTIVE|AUTOMATIC|USER FRIENDLY|ECO FRIENDLY|PORTABLE|RUGGED|SAFETY|TOTAL|
 |---------|----------|-------------|------------|--------|-------|------|-----|
 |AUTOMATION|-----|1|1|1|1|0|4|
 |USER FRIENDLY|0|-----|0|1|1|0|2|
@@ -65,7 +65,7 @@ After the basic literary survey with the customer the respective observations an
 
 ## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE:     
 1. Safety
-2. Automation  
+2. Automatic 
 3. Eco-friendly  
 4. User-friendly 
 5. Portable    
@@ -73,7 +73,7 @@ After the basic literary survey with the customer the respective observations an
 
 # PROBLEM DEFINITION VERSION 1.1:
 
-Design a chocolate wrapping machine which is safe to use for a small enterprise. The machine should be automated, eco friendly,and user friendly. The machine can be portable and should look decent with a rugged look.
+Design a chocolate wrapping machine which is safe to use for a small enterprise. The machine should be automatic, eco friendly,and user friendly. The machine can be portable, it has to be rugged with an aesthetic look.
 
 ## THE CONSTRAINTS ARE:
 1. The budget of the project is Rs.10,000.    
@@ -86,7 +86,7 @@ Design a chocolate wrapping machine which is safe to use for a small enterprise.
 8. Life of 5 years or greater
 # PROBLEM DEFINITION VERSION 1.2:
  
-Design a chocolate wrapping machine which is safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of Rs.10,000 and it has to be delivered within 3 months. The machine should be automated, userfriendly and it should have a production rate of 100 units. The size of the machine should not exceed 2ftx3ftx1ft, the packaging thickness has to 0.5mm, the heaviest pallet has to be of 75gm and this machine should run a minimum of 8 hours on battery. The machine can be portable and it has to be rugged with an aesthetic look.
+Design a chocolate wrapping machine which is safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of Rs.10,000 and it has to be delivered within 3 months. The machine should be automatic, user-friendly and it should have a production rate of 100 units. The size of the machine should not exceed 2ftx3ftx1ft, the packaging thickness has to be 0.5mm, the heaviest pallet has to be of 75gm and this machine should run a minimum of 8 hours on battery. The machine can be portable and it has to be rugged with an aesthetic look.
 
 
 ## THE FUNCTIONS ARE:
