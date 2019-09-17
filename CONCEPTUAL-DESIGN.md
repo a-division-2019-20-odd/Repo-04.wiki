@@ -11,4 +11,17 @@ Design a twist chocolate wrapping which is safe,with a minimum life of 5 years f
 
 # LIST OF FUNCTIONS:
 
+1.Chocolate storage in a box before wrapping.     
+2.Dispensing chocolate from the storage box through input    
+3.Placing on the moving belt.         
+4.Machine sensing the presence of chocolate, with help of sensors.      
+5.Machine should draw the pre-cut wrapping material and perform the wrapping   
+6.Wrapping Process to be performed by the machine using motors etc.   
+7.Machine has to run on regular power supply of 220V, 50Hz input.        
+8.Alerting system when the production process is complete.      
+9.Alerting system to notify people is the packaging materials are about to run out.    
+10.Keypad to give inputs to the machine.        
+11.Unit counter.       
+
+# FUNCTION TREE:
 
