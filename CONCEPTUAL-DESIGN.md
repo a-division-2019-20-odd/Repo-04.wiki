@@ -8,6 +8,7 @@ Design a twist chocolate wrapping which is safe,with a minimum life of 5 years f
 |----|-----|------|
 |1|Electrical energy|Sound and Light energy|
 |2|Packaging material and chocolate|Wrapped chocolate|
+|3|User inputs|Number of units produced|
 
 # LIST OF FUNCTIONS:
 
@@ -23,5 +24,30 @@ Design a twist chocolate wrapping which is safe,with a minimum life of 5 years f
 10.Keypad to give inputs to the machine.        
 11.Unit counter.       
 
+### INTERACTION BETWEEN MACHINE AND THE USER:
+
+|S.NO|USER INTERACTION|SYSTEM BEHAVIOR|
+|----|----------------|---------------|
+|1|Switching on the machine|Light turns on, waits for input|
+|2|Gives input using keyboard|Accepts the input|
+|3|-----------------|Dispenses the chocolate from the storage area|
+|4|------------------|Accepts the chocolate one by one|
+|5|Adds the pre-cut wrapping material|Wraps the chocolate using packaging material|
+|6|----------------------------------|Indicates the process completion|
+|7|----------------------------------|Stores the wrapped chocolates|
+|8|----------------------------------|Dispenses the chocolate|
+|9| Collects the chocolate|-----------------|
+
 # FUNCTION TREE:
+# GLASS BOX MODEL:
+# MORPHOLOGICAL CHART:
+
+|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|---------|------|------|------|------|
+|Dispensing chocolate from storage area|Gravity|Manual Labor|Spinning tray|-----|
+|Sensing chocolates|IR sensor|photoelectric sensor|--------|---------|
+|Movement of chocolate|Crank|Conveyor Belt|Gear Train|-----|
+|Wrapping Method|Chocoflip| Robotic arm|Dc motor placed horizontally|Dc motors facing each other|
+|Indication for process completion| Alarm| light |-----|-----|
+|Unloading|Manual Labor| Tilt| Spinning Tray|Trapdoor|
 
