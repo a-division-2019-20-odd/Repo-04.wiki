@@ -10,6 +10,8 @@ Design a twist chocolate wrapping which is safe,with a minimum life of 5 years f
 |2|Packaging material and chocolate|Wrapped chocolate|
 |3|User inputs|Number of units produced|
 
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/blackbox.jpeg)
+
 # LIST OF FUNCTIONS:
 
 1.Chocolate storage in a box before wrapping.     
@@ -39,7 +41,15 @@ Design a twist chocolate wrapping which is safe,with a minimum life of 5 years f
 |9| Collects the chocolate|-----------------|
 
 # FUNCTION TREE:
+
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/WhatsApp%20Image%202019-09-19%20at%2011.22.42%20AM.jpeg)
+
+
 # GLASS BOX MODEL:
+
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/WhatsApp%20Image%202019-09-19%20at%2011.22.43%20AM.jpeg)
+
+
 # MORPHOLOGICAL CHART:
 
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
