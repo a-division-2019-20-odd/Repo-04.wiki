@@ -62,4 +62,6 @@ Design a twist chocolate wrapping which is safe,with a minimum life of 5 years f
 |Unloading|Manual Labor| Tilt| Spinning Tray|Trapdoor|
 
 
+The four models have been designed by using the different means on the morphological chart, and in the form of a hard copy with each of the respective team members.
+
 # Thank You!!!!
