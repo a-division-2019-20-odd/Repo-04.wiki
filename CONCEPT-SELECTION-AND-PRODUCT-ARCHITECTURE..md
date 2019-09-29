@@ -72,3 +72,52 @@ Thus the BEST CONCEPT SELECTED IS _DESIGN 4_.
 # GLASS BOX:
 ![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/glass%20box%202.jpeg)
 ![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/glass%20box%203.jpeg)
+
+
+# LIST OF FUNCTIONS AND SUB SYSTEMS:
+
+1. _TURN ON:_
+PANEL OF LIGHT TURNS ON
+THE MACHINE ASKS FOR INPUTS.
+
+2 . _DISPENSING A:   _ 
+DISPENSING COCOLATE FROM THE STORAGE AREA INTO HOOPER.  
+HOOPER TO THE SPINNING DISC.     
+DISC TO THE CONVEYOR BELT.      
+
+3 . _SENSING A:_
+THE CHOCOLATES ARE SENSED USING THE IR SENSORS.    
+INITIALISING THE PRE-CUT WRAPPING MATERIAL.       
+
+
+4 . _WRAPPING OF CHOCOLATES:_
+ACCEPTING THE WRAPPING MATERIAL.   
+PLACING OF MATERIAL FOR THE CHOCOLATE
+TWIST WRAPPING IS DONE BY THE DC MOTORS.
+
+5 . _SENSING B:   _   
+THE IR SENSOR DETECTS THE CHOCOLATES
+IT DISPLAYS THE UNITS PRODUCES ON THE LED SCREEN.
+
+6 . _DISPENSING B:_
+LIGHT TO INDICATE PROCESS COMPLETION TURNS ON.     
+SEALING OF WRAPPED CHOCOLATE HAPPENS MANUALLY.     
+STORING OF WRAPPED CHOCOLATE.       
+DISPENSING INTO UNLOADING AREA.          
+
+# FUNCTIONAL TREE VS COMPONENT HIERARCHY:  
+
+# SYSTEM INTERACTION TABLE:
+
+|S.NO|USER INTERACTION|SYSTEM BEHAVIOR|
+|----|----------------|---------------|
+|1|Switching on the machine|Light turns on, waits for input|
+|2|Gives input using keyboard|Accepts the input|
+|3|-----------------|Dispenses the chocolate from the storage area into the hooper|
+|4|------------------|Accepts the chocolate one by one using the help of the spinning wheel|
+|5|------------------|sensing of chocolate using ir sensors|
+|6|Adds the pre-cut wrapping material|accepts the pre cut wrapping material, places it properly for the chocolates and wrapping is done by the dc motors|
+|7|----------------------------------|Indicates the process completion with help of light, displays the units produced on the led screen with help of sensor|
+|8|----------------------------------|Chocolates are sealed manually and stored the wrapped chocolates|
+|9|----------------------------------|Dispenses the chocolate into the unloading area.|
+|10| Collects the chocolate|-----------------|
