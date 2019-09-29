@@ -63,3 +63,7 @@ Thus the BEST CONCEPT SELECTED IS _DESIGN 4_.
 ||RUGGED|-5|The machine uses a C channel to mobilise the chocolate from the loading area to the conveyor belt which is an extrusion making the machine less rugged|
 ||USE OF STANDARD PARTS|8|The machine all standard parts basic sensors, and dc motors to perform wrapping|
 ||PORTABLE|-1|The machine is not portable because it has extrusions which makes it difficult to transfer from one place to another|
+
+# FUNCTION TREE:
+
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/function%20tree2.jpeg)
