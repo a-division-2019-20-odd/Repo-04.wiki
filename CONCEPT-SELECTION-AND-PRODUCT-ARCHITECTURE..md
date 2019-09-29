@@ -59,6 +59,7 @@ Thus the BEST CONCEPT SELECTED IS _DESIGN 4_.
 ||PORTABLE|-1|The machine is rugged but its table top fixed|
 |4|SAFETY|18|The machine keeps the chocolates covered the entire process from the loading to the unloading it only involves manual intervention to seal the chocolates|
 ||TWIST WRAPPING|8|The machine performs chocolate wrapping using dc motors|
+||SEMI AUTOMATIC|7|The chocolates need to be sealed manually|
 ||ECO-FRIENDLY|6|The machine uses biodegradable plastic to perform the wrapping|
 ||RUGGED|-5|The machine uses a C channel to mobilise the chocolate from the loading area to the conveyor belt which is an extrusion making the machine less rugged|
 ||USE OF STANDARD PARTS|8|The machine all standard parts basic sensors, and dc motors to perform wrapping|
@@ -67,3 +68,7 @@ Thus the BEST CONCEPT SELECTED IS _DESIGN 4_.
 # FUNCTION TREE:
 
 ![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/function%20tree2.jpeg)
+
+# GLASS BOX:
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/glass%20box%202.jpeg)
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/glass%20box%203.jpeg)
