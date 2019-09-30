@@ -1,11 +1,11 @@
-# LIST OF PRIORITISED OBJECTIVES:
-1.Twist Wrapping.
-2.Safety.
-3.Semi-automatic.
-4.Eco-friendly.
-5.Use of standard parts.
-6.Rugged.
-7.Portable.
+# LIST OF PRIORITISED OBJECTIVES:      
+1.Twist Wrapping.       
+2.Safety.       
+3.Semi-automatic.          
+4.Eco-friendly.          
+5.Use of standard parts.          
+6.Rugged.             
+7.Portable.            
 
 # WEIGHTAGE ASSIGNED TO THE OBJECTIVES:
 
@@ -106,6 +106,9 @@ STORING OF WRAPPED CHOCOLATE.
 DISPENSING INTO UNLOADING AREA.          
 
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY:  
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/comp%201.jpeg?raw=true)
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/comp%202.jpeg?raw=true)
+It is mandatory that the standard assembling parts like fasteners, screws etc are required in the list to assemble all the components mentioned in the list . also micro controllers, sensors, wires to make connections of electrical components. Body building material like acrylic sheets, aluminium sheet are required.
 
 # SYSTEM INTERACTION TABLE:
 
