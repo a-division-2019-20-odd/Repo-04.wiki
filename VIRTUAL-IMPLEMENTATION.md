@@ -1,3 +1,6 @@
 
 # 3-D IMAGES OF EACH SUBSYSTEM.. 
 ![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/open.jpeg)
+
+
+Image of the mouth of the machine.
