@@ -7,3 +7,4 @@ Image of the mouth of the machine.
 ![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/front.jpeg)
 
 Side view of the machine.
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/lateral.jpeg)
