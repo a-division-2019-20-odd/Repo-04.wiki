@@ -14,3 +14,7 @@
 
 # Circuit Diagram of the Systems.
 The circuit diagram here are for two systems, but these itself keep repeating across the system.
+
+Circuit diagrams for each of the respective conveyor belts.
+
+Circuit diagram of the screw mechanism and twisting mechanism..
