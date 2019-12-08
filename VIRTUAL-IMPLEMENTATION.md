@@ -16,5 +16,6 @@
 The circuit diagram here are for two systems, but these itself keep repeating across the system.
 
 Circuit diagrams for each of the respective conveyor belts.
+![](https://github.com/a-division-2019-20-odd/Repo-04/blob/master/circuit.1.jpeg)
 
 Circuit diagram of the screw mechanism and twisting mechanism..
